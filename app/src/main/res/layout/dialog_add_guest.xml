@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/etGuestName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Guest Name (e.g. Ayesha or Tariq Family)"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etGuestPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Phone Number (e.g. 0300-1234567)"
+            android:inputType="phone" />
+
+        <EditText
+            android:id="@+id/etGuestType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Type (Family / Individual)"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etGuestEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Assigned Event (Mehndi / Barat / Walima)"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etGuestRsvp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="RSVP Status (Accepted / Pending / Declined)"
+            android:inputType="textCapWords" />
+
+    </LinearLayout>
+</ScrollView>

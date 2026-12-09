@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409876898587",
+    "project_id": "wedora-c4873",
+    "storage_bucket": "wedora-c4873.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409876898587:android:7db2793168d1c7c10ca9be",
+        "android_client_info": {
+          "package_name": "com.example.wedora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_bX2ln7tJXjHG4WgLkMh9u1TRwPDwax4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

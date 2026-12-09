@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wedora_ivory"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBackInvite"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:src="@android:drawable/ic_media_previous"
+                app:tint="@color/wedora_burgundy" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.12"
+                    android:text="DIGITAL E-CARD ATELIER"
+                    android:textColor="@color/wedora_gold"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Invitation Generator"
+                    android:textColor="@color/wedora_burgundy"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="8dp"
+            android:text="SELECT HERITAGE TEMPLATE"
+            android:textColor="@color/wedora_muted_text"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTplBurgundy"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="10dp"
+                android:text="Royal"
+                android:textColor="@color/wedora_burgundy"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp"
+                app:strokeColor="@color/wedora_burgundy" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTplMehndi"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="10dp"
+                android:text="Mehndi"
+                android:textColor="@color/wedora_burgundy"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp"
+                app:strokeColor="@color/wedora_gold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTplWalima"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="10dp"
+                android:text="Walima"
+                android:textColor="@color/wedora_burgundy"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp"
+                app:strokeColor="@color/wedora_gold" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etBrideName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Bride Name (e.g. Hoorain)"
+            android:inputType="textCapWords"
+            android:paddingVertical="12dp" />
+
+        <EditText
+            android:id="@+id/etGroomName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Groom Name (e.g. Zayan)"
+            android:inputType="textCapWords"
+            android:paddingVertical="12dp" />
+
+        <EditText
+            android:id="@+id/etInviteEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Event Name (e.g. Barat &amp; Nikkah)"
+            android:inputType="textCapWords"
+            android:paddingVertical="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etInviteDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:hint="Date (20 Dec 2026)"
+                android:inputType="text"
+                android:paddingVertical="12dp" />
+
+            <EditText
+                android:id="@+id/etInviteTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:hint="Time (7:30 PM)"
+                android:inputType="text"
+                android:paddingVertical="12dp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etInviteVenue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Venue &amp; City (e.g. Shahi Mahal, Lahore)"
+            android:inputType="textCapWords"
+            android:paddingVertical="12dp" />
+
+        <EditText
+            android:id="@+id/etInviteMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Custom Blessing / Message"
+            android:inputType="textMultiLine"
+            android:paddingVertical="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPreviewInvite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="@color/wedora_burgundy"
+            android:minHeight="48dp"
+            android:paddingVertical="12dp"
+            android:text="Update Card Preview"
+            android:textColor="@color/wedora_ivory"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:cornerRadius="8dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardInvitePreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="@color/wedora_burgundy"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:strokeColor="@color/wedora_gold"
+            app:strokeWidth="2dp">
+
+            <LinearLayout
+                android:id="@+id/layoutInviteCanvas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:id="@+id/tvCardHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:letterSpacing="0.14"
+                    android:text="BISMILLAH-IR-RAHMAN-IR-RAHIM"
+                    android:textColor="@color/wedora_gold"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvCardCouple"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:text="Hoorain  &amp;  Zayan"
+                    android:textColor="@color/wedora_ivory"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvCardEvent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="BARAT &amp; NIKKAH CELEBRATION"
+                    android:textColor="@color/wedora_gold"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvCardDateTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="20 Dec 2026 • 7:30 PM"
+                    android:textColor="@color/wedora_ivory"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvCardVenue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:text="Shahi Mahal, Gulberg Lahore"
+                    android:textColor="@color/wedora_ivory"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvCardBlessing"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:text="Your presence and prayers will complete our joy."
+                    android:textColor="@color/wedora_ivory"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaveInviteImage"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingVertical="10dp"
+                android:text="Save Image"
+                android:textColor="@color/wedora_burgundy"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp"
+                app:strokeColor="@color/wedora_burgundy" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShareInvite"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/wedora_burgundy"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingVertical="10dp"
+                android:text="Share Card"
+                android:textColor="@color/wedora_ivory"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

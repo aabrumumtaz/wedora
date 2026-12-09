@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="WedoraHeadingSerif">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/wedora_burgundy</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="WedoraSubheadingSerif">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/wedora_charcoal</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="WedoraBodySans">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/wedora_charcoal</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="WedoraCaptionSans">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/wedora_muted_text</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>

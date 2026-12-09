@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etTaskTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Task / Item (e.g. Book Mehndi Dhol &amp; Decor)"
+        android:inputType="textCapSentences" />
+
+    <EditText
+        android:id="@+id/etTaskCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Category (Venue / Couture / Rasams / Catering)"
+        android:inputType="textCapWords" />
+
+    <EditText
+        android:id="@+id/etTaskCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Estimated Cost in PKR (e.g. 250000)"
+        android:inputType="number" />
+
+</LinearLayout>

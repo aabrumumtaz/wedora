@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wedora_burgundy">#5A1220</color>
+    <color name="wedora_burgundy_dark">#3B0913</color>
+    <color name="wedora_gold">#C6973F</color>
+    <color name="wedora_gold_light">#F5E8C7</color>
+    <color name="wedora_champagne">#F7EFE2</color>
+    <color name="wedora_ivory">#FAF6F0</color>
+    <color name="wedora_ivory_card">#FFFDF9</color>
+    <color name="wedora_surface">#FFFFFF</color>
+    <color name="wedora_charcoal">#221C1D</color>
+    <color name="wedora_muted_text">#6E5C5F</color>
+    <color name="wedora_rose_blush">#FCE8F0</color>
+</resources>

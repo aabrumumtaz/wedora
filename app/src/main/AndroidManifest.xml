@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Wedora">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".OnboardingActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".SignupActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+
+        <activity android:name=".EventsActivity" android:exported="false" />
+        <activity android:name=".BudgetActivity" android:exported="false" />
+        <activity android:name=".ChecklistActivity" android:exported="false" />
+        <activity android:name=".GuestsActivity" android:exported="false" />
+        <activity android:name=".TimelineCalendarActivity" android:exported="false" />
+        <activity android:name=".EventDesignerActivity" android:exported="false" />
+        <activity android:name=".SummaryExportActivity" android:exported="false" />
+        <activity android:name=".EventFoodMenuActivity" android:exported="false" />
+
+        <activity android:name=".VendorsActivity" android:exported="false" />
+        <activity android:name=".VenueDetailsActivity" android:exported="false" />
+        <activity android:name=".VendorReviewsActivity" android:exported="false" />
+        <activity android:name=".AiConciergeActivity" android:exported="false" />
+        <activity android:name=".OfflineAudioPlaylistActivity" android:exported="false" />
+
+        <activity android:name=".MoodboardActivity" android:exported="false" />
+        <activity android:name=".InvitationActivity" android:exported="false" />
+        <activity android:name=".NotificationsActivity" android:exported="false" />
+        <activity android:name=".BridalAtelierStudioActivity" android:exported="false" />
+        <activity android:name=".WeddingDressesActivity" android:exported="false" />
+        <activity android:name=".HairstyleSelectionActivity" android:exported="false" />
+        <activity android:name=".MakeupArtistFinderActivity" android:exported="false" />
+        <activity android:name=".NearbyBridalStoresActivity" android:exported="false" />
+        <activity android:name=".PhotographerFinderActivity" android:exported="false" />
+        <activity android:name=".WeddingLookbookActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

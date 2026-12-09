@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/etEventTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Event Title (e.g. Grand Baraat)"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etEventType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Category (Dholki / Mehndi / Nikkah / Baraat / Walima)"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etEventDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Date (e.g. 20 Dec 2026)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etEventTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Time (e.g. 8:00 PM)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etEventVenue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Venue Name &amp; City"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etEventDressCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Dress Code / Theme Colors"
+            android:inputType="textCapSentences" />
+
+        <EditText
+            android:id="@+id/etEventAiNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Rasams &amp; Special Notes"
+            android:inputType="textMultiLine" />
+
+    </LinearLayout>
+</ScrollView>

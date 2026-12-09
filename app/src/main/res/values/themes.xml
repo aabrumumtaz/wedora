@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Wedora" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wedora_burgundy</item>
+        <item name="colorOnPrimary">@color/wedora_ivory</item>
+        <item name="colorPrimaryContainer">@color/wedora_gold_light</item>
+        <item name="colorOnPrimaryContainer">@color/wedora_burgundy_dark</item>
+        <item name="colorSecondary">@color/wedora_gold</item>
+        <item name="colorOnSecondary">@color/wedora_charcoal</item>
+        <item name="android:colorBackground">@color/wedora_ivory</item>
+        <item name="colorSurface">@color/wedora_ivory_card</item>
+        <item name="colorOnSurface">@color/wedora_charcoal</item>
+        <item name="android:statusBarColor">@color/wedora_burgundy_dark</item>
+    </style>
+
+    <style name="Theme.Wedora" parent="Base.Theme.Wedora" />
+</resources>

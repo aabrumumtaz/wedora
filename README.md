@@ -1,6 +1,6 @@
 # Wedora - AI Powered All-in-One Pakistani Wedding Planning Android Application
 
-**Wedora** is an all-in-one Android mobile application engineered in **Java** and **XML** using **Android Studio** to simplify multi-day Pakistani wedding planning across **Dholki**, **Mehndi**, **Barat**, and **Walima**. It brings together event and timeline management, bridal checklists, guest RSVPs, budget and expense tracking, venue and vendor discovery, food menus, moodboards, lookbooks, offline playlists, digital invitations, offline AI planning helpers, and **TensorFlow Lite** on-device makeup/style classification into a single culturally tailored app with a **Royal Maroon (`#5A1220`)**, **Gold (`#C6973F`)**, and **Cream (`#FAF6F0`)** visual identity.
+**Wedora** is an all-in-one Android mobile application engineered in **Java** and **XML** using **Android Studio** to simplify multi-day Pakistani wedding planning across **Dholki**, **Mehndi**, **Barat**, and **Walima**. It brings together event and timeline management, bridal checklists, guest RSVPs, budget and expense tracking, venue and vendor discovery, food menus, moodboards, lookbooks, offline playlists, digital invitations, offline AI planning helpers, and **TensorFlow Lite** on-device makeup/style classification into a single culturally tailored app 
 
 ---
 

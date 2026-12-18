@@ -17,6 +17,7 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
+// Ceremony planning screen for Dholki, Mehndi, Barat, and Walima with Firestore sync.
 
 import androidx.appcompat.app.AppCompatActivity;
 

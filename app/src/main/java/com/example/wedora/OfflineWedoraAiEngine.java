@@ -17,6 +17,7 @@ public class OfflineWedoraAiEngine {
             this.category = category;
             this.specialty = specialty;
             this.estimatedPrice = estimatedPrice;
+            // Offline AI planning helper for wedding suggestions and checklists.
         }
     }
 

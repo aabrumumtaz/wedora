@@ -30,6 +30,7 @@ public class MakeupStyleClassifier {
             this.styleLabel = styleLabel;
             this.confidencePercent = confidencePercent;
             this.allScores = allScores;
+            // TensorFlow Lite helper for on-device bridal makeup style classification.
         }
     }
 
